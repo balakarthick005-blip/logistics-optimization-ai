@@ -1,0 +1,26 @@
+---
+analyze_logistics_operations:
+  description: 'Research and analyze logistics operations for the product list: {products}.
+    Identify inefficiencies in delivery routes, inventory turnover rates, and supply
+    chain bottlenecks. Investigate industry benchmarks, current logistics practices,
+    and performance metrics for these specific products. Focus on delivery time patterns,
+    storage requirements, demand fluctuations, and transportation costs.'
+  expected_output: A comprehensive logistics analysis report in markdown format that
+    identifies specific inefficiencies in delivery routes and inventory turnover for
+    the given products. Include industry benchmarks, current performance metrics,
+    identified bottlenecks, and quantified improvement opportunities.
+  agent: logistics_analyst
+develop_optimization_strategies:
+  description: Based on the logistics analysis provided, develop comprehensive optimization
+    strategies for {products}. Create actionable recommendations for improving delivery
+    route efficiency, inventory management, and overall logistics performance. Research
+    best practices, optimization technologies, and implementation methodologies. Focus
+    on practical solutions that can be implemented to address the identified inefficiencies.
+  expected_output: A detailed optimization strategy document in markdown format containing
+    specific, actionable recommendations for improving logistics operations. Include
+    route optimization suggestions, inventory management improvements, cost reduction
+    strategies, technology recommendations, and implementation timelines with expected
+    ROI for each recommendation.
+  agent: optimization_strategist
+  context:
+  - analyze_logistics_operations
